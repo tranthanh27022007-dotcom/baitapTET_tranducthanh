@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let input = prompt("Nhập vào một số:");
+
+      let number = parseInt(input);
+
+      if (isNaN(number)) {
+        console.log("Vui lòng nhập một số hợp lệ!");
+      } else {
+        if (number % 3 === 0) {
+          console.log(number + " là số chia hết cho 3.");
+        } else {
+          console.log(number + " không chia hết cho 3.");
+        }
+      }
+    </script>
+  </body>
+</html>

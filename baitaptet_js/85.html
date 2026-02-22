@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let name = prompt("Nhập vào tên của bạn:");
+
+      if (name === null || name.trim() === "") {
+        console.log("Vui lòng nhập tên hợp lệ!");
+      } else {
+        let upperName = name.trim().toUpperCase();
+        console.log("Tên viết hoa là:", upperName);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let input = prompt("Nhập vào một chuỗi:");
+
+      if (input === null || input.trim() === "") {
+        console.log("Chuỗi không hợp lệ!");
+      } else {
+        let length = input.length;
+        console.log("Độ dài của chuỗi là:", length);
+        let slicedString = input.slice(0, length);
+        console.log("Chuỗi sau khi cắt là:", slicedString);
+      }
+    </script>
+  </body>
+</html>

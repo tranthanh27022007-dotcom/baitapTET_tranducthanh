@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let input = prompt("Nhập vào một chuỗi:");
+
+      if (input === null || input.trim() === "") {
+        console.log("Chuỗi không hợp lệ!");
+      } else {
+        let uniqueChars = [];
+
+        for (let i = 0; i < input.length; i++) {
+          let char = input[i];
+
+          if (!uniqueChars.includes(char)) {
+            uniqueChars.push(char);
+          }
+        }
+
+        console.log("Các ký tự có trong chuỗi là:");
+        for (let i = 0; i < uniqueChars.length; i++) {
+          console.log(uniqueChars[i]);
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let input = prompt("Nhập vào một chuỗi:");
+
+      if (input === null || input.trim() === "") {
+        console.log("Chuỗi không hợp lệ!");
+      } else {
+        let normalized = input.toLowerCase().replace(/\s+/g, "");
+
+        let reversed = normalized.split("").reverse().join("");
+
+        if (normalized === reversed) {
+          console.log("Đây là chuỗi palindrome.");
+        } else {
+          console.log("Đây không phải là chuỗi palindrome.");
+        }
+      }
+    </script>
+  </body>
+</html>

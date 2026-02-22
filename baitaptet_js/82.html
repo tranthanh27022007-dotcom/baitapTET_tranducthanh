@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let numbers = [12, 7, 20, 15, 8];
+
+      console.log("=== Kiểm tra từng phần tử ===");
+      for (let i = 0; i < numbers.length; i++) {
+        if (numbers[i] % 2 === 0) {
+          console.log(numbers[i] + " là số chẵn.");
+        } else {
+          console.log(numbers[i] + " không phải là số chẵn.");
+        }
+      }
+
+      console.log("=== Kiểm tra tất cả có phải số chẵn không ===");
+      let allEven = numbers.every((num) => num % 2 === 0);
+      console.log(
+        allEven
+          ? "Tất cả các số trong mảng đều là số chẵn."
+          : "Không phải tất cả các số trong mảng đều là số chẵn.",
+      );
+
+      console.log("=== Lọc ra các số chẵn ===");
+      let evenNumbers = numbers.filter((num) => num % 2 === 0);
+      console.log("Các số chẵn trong mảng là:", evenNumbers);
+    </script>
+  </body>
+</html>

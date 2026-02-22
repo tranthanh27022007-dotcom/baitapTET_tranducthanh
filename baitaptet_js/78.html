@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let name = prompt("Nhập vào tên của bạn:");
+
+      if (name === null || name.trim() === "") {
+        console.log("Vui lòng nhập tên hợp lệ!");
+      } else {
+        name = name.trim();
+
+        if (name.startsWith("A")) {
+          console.log("Tên bắt đầu bằng chữ A.");
+        } else {
+          console.log("Tên không bắt đầu bằng chữ A.");
+        }
+      }
+    </script>
+  </body>
+</html>
